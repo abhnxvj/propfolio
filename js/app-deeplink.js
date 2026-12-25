@@ -1,4 +1,4 @@
-/* Open a specific tool when arriving with a hash, e.g. brickone.html → analyze.html#afford */
+/* Open a specific tool when arriving with a hash, e.g. index.html → analyze.html#afford */
 (function(){
   // If this is an OAuth callback (?code= or ?error=), do nothing — let supabase handle it
   if (/[?&](code|error)=/.test(location.search)) return;
