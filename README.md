@@ -1,4 +1,4 @@
-# BrickOne
+# Propfolio
 
 Real estate intelligence platform for home buyers. It helps you compare home loans, check what you can afford, decide between buying and renting, and see how a property stacks up as an investment.
 
@@ -32,7 +32,7 @@ Locally, open `analyze.html` with the extension. The extension-free URLs like `/
 ## File Structure
 
 ```
-brickone/
+propfolio/
 ├── index.html               ← Landing page (hero, features, bento, testimonials, AFX, CTA, footer)
 ├── analyze.html             ← Dashboard app (EMI Loan, Affordability, Buy vs Rent, Investment)
 ├── privacy-policy.html      ← Privacy policy page
